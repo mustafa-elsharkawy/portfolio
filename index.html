@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mustafa Elsharkawy — Front-end Developer</title>
-<meta name="description" content="Front-end developer in Cairo building fast, accessible, single-file web interfaces.">
+<title>Mustafa Elsharkawy — Full-stack Web Developer, Graphic Designer and Video Editor</title>
+<meta name="description" content="Full-stack web developer, graphic designer and video editor in Cairo: interfaces, server logic and databases, visual design, video editing, and written documents.">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230B1B33'/%3E%3Ctext x='12' y='17' font-family='Georgia,serif' font-size='13' fill='%23F7F5F0' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,7 +30,7 @@ header.top{border-bottom:1px solid var(--line);background:rgba(247,245,240,.9);p
 .name small{display:block;font-weight:400;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 nav.links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
 nav.links a:hover{color:var(--ink)}
-.hero{padding:76px 0 56px;border-bottom:1px solid var(--line)}
+.hero{padding:76px 24px 56px;border-bottom:1px solid var(--line)}
 .hero .grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:48px;align-items:start}
 .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
 h1{font-size:44px;line-height:1.15;letter-spacing:-.025em;margin:0 0 18px;font-weight:600}
@@ -52,7 +52,8 @@ h2{font-size:13px;font-family:var(--mono);text-transform:uppercase;letter-spacin
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .tag{font-family:var(--mono);font-size:11px;border:1px solid var(--line);border-radius:3px;padding:2px 7px;color:var(--muted)}
 .note{font-family:var(--ar);direction:rtl;text-align:right;font-size:13.5px;color:var(--muted);line-height:1.9;border-right:2px solid var(--line);padding-right:12px;margin-top:10px}
-.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+@media (max-width:980px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cols h3{font-size:15px;margin:0 0 8px;font-weight:600}
 .cols ul{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
 .cols li{margin-bottom:5px}
@@ -66,7 +67,7 @@ footer{padding:44px 0 64px}
 .small{font-size:12.5px;color:var(--muted)}
 @media (max-width:820px){
   h1{font-size:32px}
-  .hero{padding:48px 0 36px}
+  .hero{padding:48px 24px 36px}
   .hero .grid{grid-template-columns:1fr;gap:28px}
   .portrait{aspect-ratio:16/10;order:-1}
   .proj{grid-template-columns:1fr;gap:10px}
@@ -80,7 +81,7 @@ footer{padding:44px 0 64px}
 <body>
 <header class="top">
   <div class="wrap in">
-    <div class="name">Mustafa Elsharkawy<small>Front-end developer</small></div>
+    <div class="name">Mustafa Elsharkawy<small>Full-stack web developer · graphic designer · video editor</small></div>
     <nav class="links">
       <a href="#work">Work</a>
       <a href="#approach">Approach</a>
@@ -94,9 +95,9 @@ footer{padding:44px 0 64px}
   <div class="grid">
     <div>
       <p class="eyebrow">Cairo, Egypt · Open to freelance work</p>
-      <h1>Front-end interfaces that stay <em>small, fast and readable</em>.</h1>
-      <p class="lede">I build web interfaces in plain HTML, CSS and JavaScript. They load fast, read correctly in Arabic and English, and stay small enough for one developer to own and change later.</p>
-      <p class="ar">أبني واجهات الويب بلغات الويب الأساسية: HTML، وCSS، وJavaScript. تعمل بسرعة، وتُقرأ قراءة صحيحة بالعربية والإنجليزية، وتبقى صغيرة بما يكفي ليتولّاها مطوّر واحد ويعدّل فيها لاحقًا.</p>
+      <h1>Web products built end to end: <em>interface, server, data</em>.</h1>
+      <p class="lede">I build web products end to end: the interface in plain HTML, CSS and JavaScript, the server logic behind it, and the database that holds the data. Alongside that I design the graphics a project needs, edit its video, and write the research, CVs and office documents that go with it.</p>
+      <p class="ar">أبني منتجات الويب من أوّلها إلى آخرها: الواجهة بلغات الويب الأساسية HTML وCSS وJavaScript، ومنطق الخادم خلفها، وقاعدة البيانات التي تحفظ البيانات. وإلى جانب ذلك أصمّم الجرافيك الذي يحتاجه المشروع، وأحرّر الفيديو الخاص به، وأكتب الأبحاث والسير الذاتية وملفات الأوفيس المرتبطة به.</p>
     </div>
     <div class="portrait">
       <div><span>Portrait</span>New photograph pending.<br>Space reserved.</div>
@@ -144,7 +145,7 @@ footer{padding:44px 0 64px}
     <ol class="steps">
       <li><b>Brief</b>What the page has to do, who reads it, and what "done" means — written down before anything is built.</li>
       <li><b>Structure</b>The shape of the content first: sections, routes, states. Design follows the structure, not the other way round.</li>
-      <li><b>Build</b>Plain HTML, CSS and JavaScript in one file where that is enough. Nothing added that the interface does not use.</li>
+      <li><b>Build</b>Interface, server and data layer, using the smallest stack that carries the job. Nothing added that the product does not use.</li>
       <li><b>Review</b>Every view checked at phone and desktop widths, then handed over with the file, the reasoning and a short guide to editing it.</li>
     </ol>
     <p class="ar">أبدأ بالطلب مكتوبًا، ثم بهيكل المحتوى قبل الشكل، ثم بالبناء بأبسط ما يكفي، ثم بالمراجعة على شاشة الهاتف والحاسوب وتسليم الملف مع دليل مختصر للتعديل.</p>
@@ -156,7 +157,7 @@ footer{padding:44px 0 64px}
     <h2>Capabilities</h2>
     <div class="cols">
       <div>
-        <h3>Interface</h3>
+        <h3>Front-end</h3>
         <ul>
           <li>Semantic HTML and modern CSS</li>
           <li>Responsive layout from 320px up</li>
@@ -165,21 +166,30 @@ footer{padding:44px 0 64px}
         </ul>
       </div>
       <div>
-        <h3>Systems</h3>
+        <h3>Server and data</h3>
         <ul>
-          <li>Single-file applications with no build step</li>
-          <li>Design tokens and reusable components</li>
-          <li>Client-side routing and local state</li>
-          <li>Browser APIs: speech, storage, clipboard</li>
+          <li>Server routes and request handling</li>
+          <li>Data models and relational databases</li>
+          <li>Sign-in, sessions and permissions</li>
+          <li>APIs and third-party integrations</li>
         </ul>
       </div>
       <div>
-        <h3>Working together</h3>
+        <h3>Design and video</h3>
         <ul>
-          <li>Git and GitHub</li>
-          <li>Plain-language documentation</li>
-          <li>Handover with editable source</li>
-          <li>Arabic and English delivery</li>
+          <li>Graphic design for web and social</li>
+          <li>Layout, type and colour systems</li>
+          <li>Video editing, cuts and subtitles</li>
+          <li>Assets prepared for every screen</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Writing and delivery</h3>
+        <ul>
+          <li>Research and written reports</li>
+          <li>CVs and formal correspondence</li>
+          <li>Word, Excel and PowerPoint files</li>
+          <li>Git and GitHub, handover with editable source</li>
         </ul>
       </div>
     </div>
